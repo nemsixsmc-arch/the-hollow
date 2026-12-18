@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "the_hollow",
+	"version": "${version}",
+	"name": "The Hollow",
+	"description": "A story-driven Minecraft horror mod. Chapter 1: The First Night.",
+	"authors": [
+		"The Hollow Team"
+	],
+	"contact": {},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/the_hollow/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.thehollow.TheHollowMod"
+		],
+		"client": [
+			"com.thehollow.client.TheHollowModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
